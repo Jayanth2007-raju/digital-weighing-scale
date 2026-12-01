@@ -46,7 +46,7 @@ Traditional weighing methods may require manual reading and adjustment. This pro
 
 ## Project Photograph
 
-![Digital Weighing Scale Prototype](prototype.jpg)
+![Digital Weighing Scale Prototype](prototype.jpeg)
 
 ## Technologies Used
 
@@ -74,4 +74,4 @@ Embedded Systems | IoT | Electronics
 
 ## Author
 
-Add your name and GitHub profile link here.
+Kalidindi Jayanth Srinivasa Raju
